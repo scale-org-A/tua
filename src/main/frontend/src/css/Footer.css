@@ -1,0 +1,30 @@
+/**** LANDING PAGE ****/
+.footer {
+  background-color: var(--purple);
+  bottom: 0;
+  height: 40px;
+}
+
+.roleMenu{
+  background-color: transparent;
+  border: 1px solid transparent;
+  color: var(--dark);
+}
+
+.roleMenu:hover {
+  background-color: transparent;
+  border: 1px solid transparent;
+  color: var(--dark);
+}
+
+.show > .roleMenu:focus {
+  background-color: transparent;
+  border: 1px solid transparent;
+  color: var(--dark);
+}
+
+.main-footer{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
